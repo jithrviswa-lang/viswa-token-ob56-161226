@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "functions": {
+    "app.py": {
+      "runtime": "python3.11",
+      "maxDuration": 60,
+      "memory": 1024
+    }
+  },
+  "routes": [
+    { "src": "/health",          "dest": "/app.py" },
+    { "src": "/live-config",     "dest": "/app.py" },
+    { "src": "/api/public/token","dest": "/app.py" },
+    { "src": "/guest",           "dest": "/app.py" },
+    { "src": "/access_token",    "dest": "/app.py" },
+    { "src": "/decode",          "dest": "/app.py" },
+    { "src": "/(.*)",            "dest": "/app.py" }
+  ]
+}
