@@ -1237,6 +1237,7 @@ def format_token_result(result: dict) -> dict:
 
 
 app = Flask(__name__)
+application = app  # WSGI entrypoint required by Vercel
 app.url_map.strict_slashes = False
 BOOT_TIME = time.time()
 
